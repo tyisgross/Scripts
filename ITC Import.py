@@ -25,7 +25,7 @@ time.sleep(.25)
 Driver.get(ITC)
 time.sleep(3)
 username = "tyg"
-password = "MotiveIsAwesome"
+password = ""
 Driver.find_element("id", "weblogin").send_keys(username)
 Driver.find_element("id", "webpassword").send_keys(password)
 time.sleep(2)
