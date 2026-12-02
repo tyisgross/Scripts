@@ -5,11 +5,11 @@ $userlogin = $fname + $lname.Substring(0,1)
 $useremail = $userlogin + "@cleanfleet.org"
 
 # constant variables
-$o365 = "f245ecc8-75af-4f8e-b61f-27d8114de5f3"
-$mde = "5e1e7702-a2b7-4360-8d07-2f515792896f"
-$atp = "4ef96642-f096-40de-a3e9-d83fb2f90211"
-$DSteam = "b5e025d7-5760-481e-b2bc-d3467db9353d"
-$Allhandsteam = "25de6371-623c-4817-9bd5-337184768dfe"
+$o365 = "########-75af-4f8e-b61f-########"
+$mde = "########-a2b7-4360-8d07-########"
+$atp = "########-f096-40de-a3e9-########"
+$DSteam = "########-5760-481e-b2bc-########"
+$Allhandsteam = "########-623c-4817-9bd5-########"
 
 $credential = Get-Credential
 Import-Module -UseWindowsPowerShell -Name ADSync;
